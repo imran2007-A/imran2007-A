@@ -5,8 +5,7 @@
   </picture>
 </a>
 
-I'm Imran, a 3rd-year IT student at SRM IST Ramapuram, Chennai. I build small tools for problems I actually run into, with AI as my pair programmer.
-
+I'm Imran, a 3rd-year IT student at SRM IST Ramapuram, I build  tools for problems I  run into 
 ### Projects
 
 <!-- projects:start -->
