@@ -1,0 +1,26 @@
+name: Redraw device
+on:
+  push:
+    paths: [projects.json, build.py]
+  schedule:
+    - cron: "17 3 * * *"   # once a day, to pick up newly tagged repos
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install uharfbuzz
+      - run: python build.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md device-light.svg device-dark.svg
+          git diff --cached --quiet || (git commit -m "Redraw device" && git push)
