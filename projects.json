@@ -1,0 +1,51 @@
+{
+  "name": "Imran",
+  "about": "B.Tech IT, SRM IST",
+  "line": "I build small tools|for problems I|actually run into.",
+  "projects": [
+    {
+      "name": "Mdify",
+      "built_with": "TypeScript",
+      "repo": "https://github.com/imran2007-A/Mdify",
+      "live": "https://mdify-smoky.vercel.app",
+      "color": "#ff5a1f",
+      "icon": "<path d='M20 13h15l10 10v28H20z'/><path d='M28 33h10'/><path d='M28 41h10'/>",
+      "about": "Any file into clean Markdown, on your device",
+      "screen": "Any file in.|Clean Markdown out.",
+      "demo": "file"
+    },
+    {
+      "name": "LLM Council",
+      "built_with": "Python, TypeScript",
+      "repo": "https://github.com/imran2007-A/llm-council",
+      "live": "",
+      "color": "#8f7bff",
+      "icon": "<circle cx='32' cy='32' r='5'/><path d='M28 28L20 21'/><path d='M36 28l8-7'/><path d='M28 36l-8 7'/><path d='M36 36l8 7'/><circle cx='16' cy='17.5' r='5'/><circle cx='48' cy='17.5' r='5'/><circle cx='16' cy='46.5' r='5'/><circle cx='48' cy='46.5' r='5'/>",
+      "about": "Four AIs answer, then a chairman decides",
+      "screen": "Four AIs argue.|One verdict.",
+      "demo": "council"
+    },
+    {
+      "name": "DyIsd",
+      "built_with": "C#",
+      "repo": "https://github.com/imran2007-A/DyIsd",
+      "live": "",
+      "color": "#4a93ff",
+      "icon": "<rect x='9' y='21' width='46' height='22' rx='11'/><path d='M23 30v4'/><path d='M32 27v10'/><path d='M41 30v4'/>",
+      "about": "A Dynamic Island for Windows, with voice",
+      "screen": "A Dynamic Island|for Windows.",
+      "demo": "island"
+    },
+    {
+      "name": "Driftwave",
+      "built_with": "Android, Windows",
+      "repo": "https://github.com/imran2007-A/Driftwave",
+      "live": "",
+      "color": "#22c58b",
+      "icon": "<circle cx='32' cy='32' r='3.5'/><path d='M23.5 23a13 13 0 0 0 0 18'/><path d='M40.5 23a13 13 0 0 1 0 18'/><path d='M16.5 16a23 23 0 0 0 0 32'/><path d='M47.5 16a23 23 0 0 1 0 32'/>",
+      "about": "Chat and share files over Bluetooth, no internet",
+      "screen": "Chat with|no internet.",
+      "demo": "signal"
+    }
+  ]
+}
